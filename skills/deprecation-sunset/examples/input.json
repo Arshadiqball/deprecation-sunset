@@ -1,0 +1,7 @@
+{
+  "today": "2026-04-01",
+  "old": "getTotal",
+  "replacement": "sumLines",
+  "sunset": "2026-07-01",
+  "note": "getTotal is deprecated. Use sumLines."
+}
